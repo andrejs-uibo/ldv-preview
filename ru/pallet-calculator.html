@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <title>Калькулятор объема древесины для поддонов | LDV</title>
+    <meta name="description" content="Рассчитайте объем древесины для поддонов в кубометрах по размерам досок и количеству поддонов и запросите предложение у LDV.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="LDV">
+    <meta property="og:title" content="Калькулятор объема древесины для поддонов | LDV">
+    <meta property="og:description" content="Рассчитайте объем древесины для поддонов в кубометрах по размерам досок и количеству поддонов и запросите предложение у LDV.">
+    <meta property="og:image" content="https://ldv.lv/img/LDV_bg.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+        <link rel="icon" type="image/ico" href="/ldv-preview/favicon.ico">
+    <link rel="preload" href="/ldv-preview/fonts/sofia-sans/sofia-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/ldv-preview/fonts/sofia-sans/sofia-sans-extra-condensed-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" type="text/css" href="/ldv-preview/css/app.css?id=ddab086f7788fbd5d912" />
+    <script type="application/javascript" src="/ldv-preview/js/app.js?id=1bb7ea4fa13739b32587" defer></script>
+        <script type="application/javascript" src="/ldv-preview/js/calculator.js?id=8786ed7aa446716ff195" defer></script>
+<script>
+    document.addEventListener('submit', (event) => {
+        if (event.target.id === 'contact-form') {
+            event.preventDefault();
+            event.stopPropagation();
+        }
+    }, true);
+</script>
+</head>
+<body class="has-calculator">
+<header class="site-header">
+    <div class="container">
+        <a class="site-logo" href="/ldv-preview/ru" title="SIA LDV">
+            <img src="/ldv-preview/img/LDV_logo.svg" width="88" height="32" alt="SIA LDV">
+        </a>
+        <nav class="site-nav" aria-label="Меню">
+                            <a href="/ldv-preview/ru/products" >Продукты</a>
+                            <a href="/ldv-preview/ru/treatments" >Обработка</a>
+                            <a href="/ldv-preview/ru/pallet-calculator"  aria-current="page" >Калькулятор поддонов</a>
+                            <a href="/ldv-preview/ru/contacts" >Контакты</a>
+                    </nav>
+        <div class="site-languages">
+                            <a href="/ldv-preview/pallet-calculator" hreflang="en" lang="en" title="English" >EN</a>
+                            <a href="/ldv-preview/lv/pallet-calculator" hreflang="lv" lang="lv" title="Latviešu" >LV</a>
+                            <a href="/ldv-preview/ru/pallet-calculator" hreflang="ru" lang="ru" title="Pусский"  aria-current="true" >RU</a>
+                    </div>
+        <a class="site-phone" href="tel:+37167611901" title="Телефон офиса: +371 67611901">+371 67611901</a>
+        <a class="button" href="#quote-request-form">Запросить предложение</a>
+        <details class="site-menu">
+            <summary>
+                <span class="burger" aria-hidden="true"></span>
+                <span class="site-menu-label">Меню</span>
+            </summary>
+            <div>
+                                    <a href="/ldv-preview/ru/products" >Продукты</a>
+                                    <a href="/ldv-preview/ru/treatments" >Обработка</a>
+                                    <a href="/ldv-preview/ru/pallet-calculator"  aria-current="page" >Калькулятор поддонов</a>
+                                    <a href="/ldv-preview/ru/contacts" >Контакты</a>
+                                <a href="tel:+37167611901">+371 67611901</a>
+                <p>
+                                            <a href="/ldv-preview/pallet-calculator" hreflang="en" lang="en" >English</a>
+                                            <a href="/ldv-preview/lv/pallet-calculator" hreflang="lv" lang="lv" >Latviešu</a>
+                                            <a href="/ldv-preview/ru/pallet-calculator" hreflang="ru" lang="ru"  aria-current="true" >Pусский</a>
+                                    </p>
+            </div>
+        </details>
+    </div>
+</header>
+<main>
+        <div class="page-header">
+    <div class="container">
+        <nav class="breadcrumbs" aria-label="breadcrumbs">
+    <ul>
+        <li><a href="/ldv-preview/ru">Начало</a></li>
+        <li aria-current="page">Калькулятор поддонов</li>
+    </ul>
+</nav>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Начало","item":"https://ldv.lv/ru"},{"@type":"ListItem","position":2,"name":"Калькулятор поддонов","item":"https://ldv.lv/ru/pallet-calculator"}]}</script>
+        <h1>Калькулятор поддонов</h1>
+        <p class="lead">Рассчитайте необходимый объем поддонов</p>
+    </div>
+</div>
+    <div class="section">
+        <div class="container calculator" id="pallet-calculator">
+            <div>
+                <div class="calculator-head" aria-hidden="true">
+                    <span></span>
+                    <span>Количество</span>
+                                            <span>Толщина, mm</span>
+                                            <span>Ширина, mm</span>
+                                            <span>Длина, mm</span>
+                                        <span>Объем</span>
+                </div>
+                                    <div class="calculator-row " role="group" aria-labelledby="board-0">
+    
+    <strong id="board-0">Компонент</strong>
+    <div>
+        <label for="board-count-0">Количество</label>
+        <div class="stepper">
+    <button class="calculator-subtract" type="button" data-target="board-count-0" aria-label="−1">−</button>
+    <input id="board-count-0" class="input board-count" type="number" inputmode="numeric" min="0" value="3">
+    <button class="calculator-add" type="button" data-target="board-count-0" aria-label="+1">+</button>
+</div>
+    </div>
+            <div>
+            <label for="board-height-0">Толщина <small>mm</small></label>
+            <input id="board-height-0" class="input board-dimension" data-dimension="height" type="number" inputmode="numeric" min="0" value="16">
+        </div>
+            <div>
+            <label for="board-width-0">Ширина <small>mm</small></label>
+            <input id="board-width-0" class="input board-dimension" data-dimension="width" type="number" inputmode="numeric" min="0" value="100">
+        </div>
+            <div>
+            <label for="board-length-0">Длина <small>mm</small></label>
+            <input id="board-length-0" class="input board-dimension" data-dimension="length" type="number" inputmode="numeric" min="0" value="1200">
+        </div>
+        <span class="calculator-volume"><output id="volume-0"></output> m³</span>
+    <button class="delete" type="button" aria-label="Удалить доску">×</button>
+</div>
+                                    <div class="calculator-row " role="group" aria-labelledby="board-1">
+    
+    <strong id="board-1">Компонент</strong>
+    <div>
+        <label for="board-count-1">Количество</label>
+        <div class="stepper">
+    <button class="calculator-subtract" type="button" data-target="board-count-1" aria-label="−1">−</button>
+    <input id="board-count-1" class="input board-count" type="number" inputmode="numeric" min="0" value="6">
+    <button class="calculator-add" type="button" data-target="board-count-1" aria-label="+1">+</button>
+</div>
+    </div>
+            <div>
+            <label for="board-height-1">Толщина <small>mm</small></label>
+            <input id="board-height-1" class="input board-dimension" data-dimension="height" type="number" inputmode="numeric" min="0" value="16">
+        </div>
+            <div>
+            <label for="board-width-1">Ширина <small>mm</small></label>
+            <input id="board-width-1" class="input board-dimension" data-dimension="width" type="number" inputmode="numeric" min="0" value="70">
+        </div>
+            <div>
+            <label for="board-length-1">Длина <small>mm</small></label>
+            <input id="board-length-1" class="input board-dimension" data-dimension="length" type="number" inputmode="numeric" min="0" value="1200">
+        </div>
+        <span class="calculator-volume"><output id="volume-1"></output> m³</span>
+    <button class="delete" type="button" aria-label="Удалить доску">×</button>
+</div>
+                                    <div class="calculator-row " role="group" aria-labelledby="board-2">
+    
+    <strong id="board-2">Компонент</strong>
+    <div>
+        <label for="board-count-2">Количество</label>
+        <div class="stepper">
+    <button class="calculator-subtract" type="button" data-target="board-count-2" aria-label="−1">−</button>
+    <input id="board-count-2" class="input board-count" type="number" inputmode="numeric" min="0" value="3">
+    <button class="calculator-add" type="button" data-target="board-count-2" aria-label="+1">+</button>
+</div>
+    </div>
+            <div>
+            <label for="board-height-2">Толщина <small>mm</small></label>
+            <input id="board-height-2" class="input board-dimension" data-dimension="height" type="number" inputmode="numeric" min="0" value="16">
+        </div>
+            <div>
+            <label for="board-width-2">Ширина <small>mm</small></label>
+            <input id="board-width-2" class="input board-dimension" data-dimension="width" type="number" inputmode="numeric" min="0" value="100">
+        </div>
+            <div>
+            <label for="board-length-2">Длина <small>mm</small></label>
+            <input id="board-length-2" class="input board-dimension" data-dimension="length" type="number" inputmode="numeric" min="0" value="1200">
+        </div>
+        <span class="calculator-volume"><output id="volume-2"></output> m³</span>
+    <button class="delete" type="button" aria-label="Удалить доску">×</button>
+</div>
+                                    <div class="calculator-row " role="group" aria-labelledby="board-3">
+    
+    <strong id="board-3">Компонент</strong>
+    <div>
+        <label for="board-count-3">Количество</label>
+        <div class="stepper">
+    <button class="calculator-subtract" type="button" data-target="board-count-3" aria-label="−1">−</button>
+    <input id="board-count-3" class="input board-count" type="number" inputmode="numeric" min="0" value="3">
+    <button class="calculator-add" type="button" data-target="board-count-3" aria-label="+1">+</button>
+</div>
+    </div>
+            <div>
+            <label for="board-height-3">Толщина <small>mm</small></label>
+            <input id="board-height-3" class="input board-dimension" data-dimension="height" type="number" inputmode="numeric" min="0" value="16">
+        </div>
+            <div>
+            <label for="board-width-3">Ширина <small>mm</small></label>
+            <input id="board-width-3" class="input board-dimension" data-dimension="width" type="number" inputmode="numeric" min="0" value="80">
+        </div>
+            <div>
+            <label for="board-length-3">Длина <small>mm</small></label>
+            <input id="board-length-3" class="input board-dimension" data-dimension="length" type="number" inputmode="numeric" min="0" value="1000">
+        </div>
+        <span class="calculator-volume"><output id="volume-3"></output> m³</span>
+    <button class="delete" type="button" aria-label="Удалить доску">×</button>
+</div>
+                                    <div class="calculator-row " role="group" aria-labelledby="board-4">
+    
+    <strong id="board-4">Компонент</strong>
+    <div>
+        <label for="board-count-4">Количество</label>
+        <div class="stepper">
+    <button class="calculator-subtract" type="button" data-target="board-count-4" aria-label="−1">−</button>
+    <input id="board-count-4" class="input board-count" type="number" inputmode="numeric" min="0" value="9">
+    <button class="calculator-add" type="button" data-target="board-count-4" aria-label="+1">+</button>
+</div>
+    </div>
+            <div>
+            <label for="board-height-4">Толщина <small>mm</small></label>
+            <input id="board-height-4" class="input board-dimension" data-dimension="height" type="number" inputmode="numeric" min="0" value="75">
+        </div>
+            <div>
+            <label for="board-width-4">Ширина <small>mm</small></label>
+            <input id="board-width-4" class="input board-dimension" data-dimension="width" type="number" inputmode="numeric" min="0" value="95">
+        </div>
+            <div>
+            <label for="board-length-4">Длина <small>mm</small></label>
+            <input id="board-length-4" class="input board-dimension" data-dimension="length" type="number" inputmode="numeric" min="0" value="120">
+        </div>
+        <span class="calculator-volume"><output id="volume-4"></output> m³</span>
+    <button class="delete" type="button" aria-label="Удалить доску">×</button>
+</div>
+                                    <div class="calculator-row  is-hidden " role="group" aria-labelledby="board-5">
+    
+    <strong id="board-5">Компонент</strong>
+    <div>
+        <label for="board-count-5">Количество</label>
+        <div class="stepper">
+    <button class="calculator-subtract" type="button" data-target="board-count-5" aria-label="−1">−</button>
+    <input id="board-count-5" class="input board-count" type="number" inputmode="numeric" min="0" value="0">
+    <button class="calculator-add" type="button" data-target="board-count-5" aria-label="+1">+</button>
+</div>
+    </div>
+            <div>
+            <label for="board-height-5">Толщина <small>mm</small></label>
+            <input id="board-height-5" class="input board-dimension" data-dimension="height" type="number" inputmode="numeric" min="0" value="75">
+        </div>
+            <div>
+            <label for="board-width-5">Ширина <small>mm</small></label>
+            <input id="board-width-5" class="input board-dimension" data-dimension="width" type="number" inputmode="numeric" min="0" value="95">
+        </div>
+            <div>
+            <label for="board-length-5">Длина <small>mm</small></label>
+            <input id="board-length-5" class="input board-dimension" data-dimension="length" type="number" inputmode="numeric" min="0" value="120">
+        </div>
+        <span class="calculator-volume"><output id="volume-5"></output> m³</span>
+    <button class="delete" type="button" aria-label="Удалить доску">×</button>
+</div>
+                                    <div class="calculator-row  is-hidden " role="group" aria-labelledby="board-6">
+    
+    <strong id="board-6">Компонент</strong>
+    <div>
+        <label for="board-count-6">Количество</label>
+        <div class="stepper">
+    <button class="calculator-subtract" type="button" data-target="board-count-6" aria-label="−1">−</button>
+    <input id="board-count-6" class="input board-count" type="number" inputmode="numeric" min="0" value="0">
+    <button class="calculator-add" type="button" data-target="board-count-6" aria-label="+1">+</button>
+</div>
+    </div>
+            <div>
+            <label for="board-height-6">Толщина <small>mm</small></label>
+            <input id="board-height-6" class="input board-dimension" data-dimension="height" type="number" inputmode="numeric" min="0" value="75">
+        </div>
+            <div>
+            <label for="board-width-6">Ширина <small>mm</small></label>
+            <input id="board-width-6" class="input board-dimension" data-dimension="width" type="number" inputmode="numeric" min="0" value="95">
+        </div>
+            <div>
+            <label for="board-length-6">Длина <small>mm</small></label>
+            <input id="board-length-6" class="input board-dimension" data-dimension="length" type="number" inputmode="numeric" min="0" value="120">
+        </div>
+        <span class="calculator-volume"><output id="volume-6"></output> m³</span>
+    <button class="delete" type="button" aria-label="Удалить доску">×</button>
+</div>
+                                    <div class="calculator-row  is-hidden " role="group" aria-labelledby="board-7">
+    
+    <strong id="board-7">Компонент</strong>
+    <div>
+        <label for="board-count-7">Количество</label>
+        <div class="stepper">
+    <button class="calculator-subtract" type="button" data-target="board-count-7" aria-label="−1">−</button>
+    <input id="board-count-7" class="input board-count" type="number" inputmode="numeric" min="0" value="0">
+    <button class="calculator-add" type="button" data-target="board-count-7" aria-label="+1">+</button>
+</div>
+    </div>
+            <div>
+            <label for="board-height-7">Толщина <small>mm</small></label>
+            <input id="board-height-7" class="input board-dimension" data-dimension="height" type="number" inputmode="numeric" min="0" value="75">
+        </div>
+            <div>
+            <label for="board-width-7">Ширина <small>mm</small></label>
+            <input id="board-width-7" class="input board-dimension" data-dimension="width" type="number" inputmode="numeric" min="0" value="95">
+        </div>
+            <div>
+            <label for="board-length-7">Длина <small>mm</small></label>
+            <input id="board-length-7" class="input board-dimension" data-dimension="length" type="number" inputmode="numeric" min="0" value="120">
+        </div>
+        <span class="calculator-volume"><output id="volume-7"></output> m³</span>
+    <button class="delete" type="button" aria-label="Удалить доску">×</button>
+</div>
+                                    <div class="calculator-row  is-hidden " role="group" aria-labelledby="board-8">
+    
+    <strong id="board-8">Компонент</strong>
+    <div>
+        <label for="board-count-8">Количество</label>
+        <div class="stepper">
+    <button class="calculator-subtract" type="button" data-target="board-count-8" aria-label="−1">−</button>
+    <input id="board-count-8" class="input board-count" type="number" inputmode="numeric" min="0" value="0">
+    <button class="calculator-add" type="button" data-target="board-count-8" aria-label="+1">+</button>
+</div>
+    </div>
+            <div>
+            <label for="board-height-8">Толщина <small>mm</small></label>
+            <input id="board-height-8" class="input board-dimension" data-dimension="height" type="number" inputmode="numeric" min="0" value="75">
+        </div>
+            <div>
+            <label for="board-width-8">Ширина <small>mm</small></label>
+            <input id="board-width-8" class="input board-dimension" data-dimension="width" type="number" inputmode="numeric" min="0" value="95">
+        </div>
+            <div>
+            <label for="board-length-8">Длина <small>mm</small></label>
+            <input id="board-length-8" class="input board-dimension" data-dimension="length" type="number" inputmode="numeric" min="0" value="120">
+        </div>
+        <span class="calculator-volume"><output id="volume-8"></output> m³</span>
+    <button class="delete" type="button" aria-label="Удалить доску">×</button>
+</div>
+                                    <div class="calculator-row  is-hidden " role="group" aria-labelledby="board-9">
+    
+    <strong id="board-9">Компонент</strong>
+    <div>
+        <label for="board-count-9">Количество</label>
+        <div class="stepper">
+    <button class="calculator-subtract" type="button" data-target="board-count-9" aria-label="−1">−</button>
+    <input id="board-count-9" class="input board-count" type="number" inputmode="numeric" min="0" value="0">
+    <button class="calculator-add" type="button" data-target="board-count-9" aria-label="+1">+</button>
+</div>
+    </div>
+            <div>
+            <label for="board-height-9">Толщина <small>mm</small></label>
+            <input id="board-height-9" class="input board-dimension" data-dimension="height" type="number" inputmode="numeric" min="0" value="75">
+        </div>
+            <div>
+            <label for="board-width-9">Ширина <small>mm</small></label>
+            <input id="board-width-9" class="input board-dimension" data-dimension="width" type="number" inputmode="numeric" min="0" value="95">
+        </div>
+            <div>
+            <label for="board-length-9">Длина <small>mm</small></label>
+            <input id="board-length-9" class="input board-dimension" data-dimension="length" type="number" inputmode="numeric" min="0" value="120">
+        </div>
+        <span class="calculator-volume"><output id="volume-9"></output> m³</span>
+    <button class="delete" type="button" aria-label="Удалить доску">×</button>
+</div>
+                                <button class="button is-outlined" id="add-pallet-board" type="button">Добавить доску</button>
+            </div>
+            <div class="calculator-total">
+                <div>
+                    <label for="pallet-count-count">Количество поддонов</label>
+                    <div class="stepper">
+    <button class="calculator-subtract" type="button" data-target="pallet-count-count" aria-label="−1">−</button>
+    <input id="pallet-count-count" class="input " type="number" inputmode="numeric" min="0" value="200">
+    <button class="calculator-add" type="button" data-target="pallet-count-count" aria-label="+1">+</button>
+</div>
+                </div>
+                <dl>
+                    <div class="calculator-pallet">
+                        <dt>Один поддон</dt>
+                        <dd id="pallet-volume"></dd>
+                    </div>
+                    <div>
+                        <dt>Общий объем</dt>
+                        <dd id="result" class="calculator-result" aria-live="polite"></dd>
+                    </div>
+                </dl>
+                <button class="button is-wood modal-trigger" type="button" data-target="quote-request-form">Запросить предложение!</button>
+                <p>Позвольте нам вернуться к вам с нашим лучшим предложением!</p>
+            </div>
+        </div>
+    </div>
+    <dialog class="dialog" id="quote-request-form" aria-labelledby="quote-request-title">
+    <button class="delete close-form" type="button" aria-label="Отменить">×</button>
+    <form id="contact-form">
+        <h2 id="quote-request-title">Отправьте нам запрос на предложение</h2>
+        <p class="lead">И мы свяжемся с Вами с предложением</p>
+        <input name="lang" type="hidden" value="ru">
+<div class="field">
+    <label for="contact-email">Электронная почта</label>
+    <div class="control">
+        <input id="contact-email" name="email" class="input" type="email" autocomplete="email" placeholder="Ваш адрес электронной почты">
+    </div>
+    <p class="help"></p>
+</div>
+<div class="field">
+    <label for="contact-name">Имя</label>
+    <div class="control">
+        <input id="contact-name" name="name" class="input" type="text" autocomplete="name" placeholder="Ваше полное имя (необязательно)">
+    </div>
+    <p class="help"></p>
+</div>
+<div class="field">
+    <label for="contact-company">Компания</label>
+    <div class="control">
+        <input id="contact-company" name="company" class="input" type="text" autocomplete="organization" placeholder="Название компании, которую вы представляете (необязательно)">
+    </div>
+    <p class="help"></p>
+</div>
+<div class="field">
+    <label for="contact-message">Примечания</label>
+    <div class="control">
+        <textarea id="contact-message" name="message" class="input" rows="5" placeholder="Дополнительные примечания (необязательно)"></textarea>
+    </div>
+    <p class="help"></p>
+</div>
+<div>
+    <div class="control">
+        <input name="recaptcha" id="recaptcha" type="hidden" />
+    </div>
+    <p class="help"></p>
+</div>
+<script>
+    function getRecaptcha() {
+        // Missing when an ad blocker stops Google's script. The server then asks for it under the form.
+        if (typeof grecaptcha === 'undefined') {
+            return;
+        }
+        grecaptcha.ready(function () {
+            grecaptcha.execute('preview', {action: 'contact'}).then(function (token) {
+                if (token) {
+                    document.getElementById('recaptcha').value = token;
+                }
+            });
+        });
+    }
+</script>
+<p class="help" style="margin-bottom: 14px;">Предпросмотр: эта форма отключена и ничего не отправляет.</p>
+<p id="form-error" class="help" role="alert" style="display: none;">
+    Не удалось отправить сообщение. Пожалуйста, попробуйте ещё раз или напишите нам на ldv@ldv.lv.</p>
+        <div class="buttons">
+            <button class="button" type="submit">Отправить</button>
+            <button class="button is-outlined close-form" type="button">Отменить</button>
+        </div>
+    </form>
+    <div id="success-message" class="success-message" role="status" style="display: none;">
+    <p>Благодарим Вас за обращение к нам! Мы свяжемся с Вами как можно скорее.</p>
+</div>
+</dialog>
+</main>
+<div class="section is-pale">
+    <div class="container">
+        <div class="association">
+    <a href="http://www.latviantimber.lv/" target="_blank" rel="noopener">
+        <img width="230" height="140" loading="lazy" src="/ldv-preview/images/timberAssoc/Latvian-timber-producers-and-exporters-association-logo-en.jpg" alt="Латвийская ассоциация производителей и продавцов древесины">
+    </a>
+    <p>Член Латвийской ассоциации производителей и продавцов древесины с 1998 года.</p>
+</div>
+    </div>
+</div>
+<section class="section is-green">
+    <div class="container call-to-action">
+        <div>
+            <h2>Связаться с нами</h2>
+            <p class="lead">Наша опытная команда по продажам поможет с любыми вопросами, которые могут у Вас возникнуть!</p>
+        </div>
+        <div class="buttons">
+            <a class="button is-wood" href="/ldv-preview/ru/contacts">Написать нам</a>
+            <a class="button is-outlined" href="tel:+37167611901">+371 67611901</a>
+        </div>
+    </div>
+</section>
+<footer class="site-footer">
+    <div class="container">
+        <div>
+            <h2>Контакты</h2>
+            <a href="mailto:ldv@ldv.lv"
+               class="site-footer-email"
+               title="Почта для связи: ldv@ldv.lv">ldv@ldv.lv</a>
+            <ul>
+                <li>
+                    <a href="tel:+37167611901" title="Телефон офиса: +371 67611901">+371 67611901</a>
+                </li>
+                <li>
+                    <a href="https://maps.app.goo.gl/pEwu2X4gewnVeSY46"
+                       target="_blank"
+                       rel="noopener"
+                       title="Расположение офиса: Uriekstes iela 2B, LV-1005, Рига, Латвия">Uriekstes iela 2B, LV-1005, Рига, Латвия</a>
+                </li>
+            </ul>
+        </div>
+        <div>
+            <h2>Продукты</h2>
+            <ul>
+                                    <li><a href="/ldv-preview/ru/products#unseasoned-pallet-wood">Заготовки для поддонов</a></li>
+                                    <li><a href="/ldv-preview/ru/products#unseasoned-sawfalling-construction-timbers">Xвойныe пиломатериалы</a></li>
+                                    <li><a href="/ldv-preview/ru/products#hardwoods">Пиломатериалы твердолиственных пород</a></li>
+                                <li><a href="/ldv-preview/ru/pallet-calculator">Калькулятор поддонов</a></li>
+            </ul>
+        </div>
+        <div>
+            <h2>Обработка</h2>
+            <ul>
+                                    <li><a href="/ldv-preview/ru/treatments#antistain-treatment">Aнтисептическая обработка</a></li>
+                                    <li><a href="/ldv-preview/ru/treatments#ht-treatment">Термическая обработка</a></li>
+                                    <li><a href="/ldv-preview/ru/treatments#vacuum-pressure-impregnation">Вакуумная пропитка древесины</a></li>
+                                    <li><a href="/ldv-preview/ru/treatments#fumigation">Фумигация</a></li>
+                            </ul>
+        </div>
+        <p class="site-footer-legal">
+            1992–2026 © SIA LDV, все права защищены        </p>
+    </div>
+</footer>
+</body>
+</html>
